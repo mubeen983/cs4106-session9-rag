@@ -12,7 +12,7 @@ st.caption("CS4106 — Foundations of Generative AI")
 # ---- Settings (API key entered safely here, never hard-coded) ----
 with st.sidebar:
     st.header("Settings")
-    # On Render the key comes from the secret env var GROQ_API_KEY
+    # On Streamlit Cloud the key comes from the app Secret GROQ_API_KEY
     api_key = os.environ.get("GROQ_API_KEY", "")
     if api_key:
         st.success("Groq key loaded from server secret")

@@ -4,4 +4,4 @@ Groq · Sentence-Transformers · FAISS · Streamlit. Upload PDF/DOCX/TXT, ask a 
 
 Team: Abdullah Imran (B04-0923-000055), Mubeen Tariq (B04-0923-000025)
 
-Deployed on Render (free plan) with `render.yaml`. The Groq key is a secret env var `GROQ_API_KEY`, never in code.
+Deployed free on Streamlit Community Cloud. The Groq key is stored as the app Secret `GROQ_API_KEY`, never in code.
